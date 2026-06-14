@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: glim-backend
+    runtime: node
+    buildCommand: npm install
+    startCommand: node index.js
+    envVars:
+      - key: FIREBASE_SERVICE_ACCOUNT_JSON
+        sync: false   # Set this manually in Render dashboard
+      - key: PORT
+        value: 3000
